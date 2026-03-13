@@ -1,0 +1,3 @@
+file in write mode  Hi! I am a bot
+ File in append mode 
+Hi! I am a bot
